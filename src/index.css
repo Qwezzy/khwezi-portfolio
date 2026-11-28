@@ -215,5 +215,21 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Story timeline: a thin bead-coloured rail on desktop */
+@media (min-width: 768px) {
+  .story-line::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: repeating-linear-gradient(to bottom, var(--sienna) 0 6px, transparent 6px 10px, #2A7F8E 10px 16px, transparent 16px 20px);
+    opacity: 0.5;
+  }
+  .story-line li > div:first-child { padding-left: 28px; }
+  .story-dot { position: absolute; left: 0; top: 4px; }
+}
+
 .client-logo { filter: grayscale(1) brightness(0); opacity: 0.6; transition: opacity .3s; }
 .client-logo:hover { opacity: 0.9; }
