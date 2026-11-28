@@ -6,7 +6,7 @@ export const AUDIT_PRICE = 'R4,500';
 export const BOOKING_URL = 'https://calendly.com/khwezi-flatela/meet-with-khwezi-flatela';
 // Mailchimp embedded-form action URL (Audience > Signup forms > Embedded forms, the <form action="...">).
 // Looks like https://<x>.us21.list-manage.com/subscribe/post?u=<u>&id=<id>&f_id=<f>. Leave '' to hide the pop-up.
-export const MAILCHIMP_URL = '';
+export const MAILCHIMP_URL = 'https://khemo.us4.list-manage.com/subscribe/post?u=0d2cecbb4170870ae881aa4c5&id=9070364efc&f_id=00aa18eaf0';
 export const WA_NUMBER = '27766311195';
 export const EMAIL = 'khwezi@khwezi.online';
 const AUDIT_MSG = `Hi Khwezi, I'd like to book the ${AUDIT_PRICE} Quick-Win Audit. Company: ... Main process to look at: ...`;
