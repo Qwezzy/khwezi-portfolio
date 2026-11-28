@@ -1,4 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#111110"/>
-  <text x="32" y="46" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-style="italic" fill="#D9764B">K</text>
+  <rect width="64" height="64" rx="14" fill="#F2EDE3"/>
+  <g transform="translate(32 32) scale(0.92) translate(-32 -32)">
+    <g fill="#2A7F8E">
+      <polygon points="32,13 35,28.5 32,32 29,28.5" transform="rotate(45 32 32)"/>
+      <polygon points="32,13 35,28.5 32,32 29,28.5" transform="rotate(135 32 32)"/>
+      <polygon points="32,13 35,28.5 32,32 29,28.5" transform="rotate(225 32 32)"/>
+      <polygon points="32,13 35,28.5 32,32 29,28.5" transform="rotate(315 32 32)"/>
+    </g>
+    <g><polygon points="32,3 32,32 27.2,27.2" fill="#111110"/><polygon points="32,3 36.8,27.2 32,32" fill="#B14B22"/></g>
+    <g transform="rotate(90 32 32)"><polygon points="32,3 32,32 27.2,27.2" fill="#111110"/><polygon points="32,3 36.8,27.2 32,32" fill="#B14B22"/></g>
+    <g transform="rotate(180 32 32)"><polygon points="32,3 32,32 27.2,27.2" fill="#111110"/><polygon points="32,3 36.8,27.2 32,32" fill="#B14B22"/></g>
+    <g transform="rotate(270 32 32)"><polygon points="32,3 32,32 27.2,27.2" fill="#111110"/><polygon points="32,3 36.8,27.2 32,32" fill="#B14B22"/></g>
+    <circle cx="32" cy="32" r="3.4" fill="#F7F3EA" stroke="#111110" stroke-width="1.2"/>
+  </g>
 </svg>

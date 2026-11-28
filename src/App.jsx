@@ -17,6 +17,7 @@ import {
   FileText,
 } from 'lucide-react';
 import { getSiteData } from './siteData';
+import { StarMark, BeadBand, BeadDot, BEAD } from './heritage';
 
 import { AUDIT_CAP, AUDIT_PRICE, BOOKING_URL as CAL, WA, WA_AUDIT, MAIL_AUDIT } from './config';
 import { outcomes } from './outcomes';
@@ -130,7 +131,7 @@ const AutomationCalculator = () => {
 export default function App() {
   const [scrolled, setScrolled] = useState(false);
   const [expandedProject, setExpandedProject] = useState(null);
-  const { projects, services, packages, capabilities, experience, stats, methodology, proof, trustClients } = getSiteData({ Layers, Smartphone, Cpu, Zap });
+  const { projects, services, packages, capabilities, experience, story, stats, methodology, proof, trustClients } = getSiteData({ Layers, Smartphone, Cpu, Zap });
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -144,7 +145,8 @@ export default function App() {
     <div className="body-font grain" style={{ background: 'var(--bone)', color: 'var(--ink)', minHeight: '100vh', position: 'relative', overflowX: 'clip' }}>
       <nav className="fixed top-0 left-0 right-0 transition-all duration-500" style={{ zIndex: 50, background: scrolled ? 'rgba(242, 237, 227, 0.85)' : 'transparent', backdropFilter: scrolled ? 'blur(14px)' : 'none', WebkitBackdropFilter: scrolled ? 'blur(14px)' : 'none', borderBottom: scrolled ? '1px solid var(--rule)' : '1px solid transparent' }}>
         <div className="max-w-7xl mx-auto px-6 md:px-10 h-16 flex items-center justify-between">
-          <a href="#home" className="flex items-baseline gap-2">
+          <a href="#home" className="flex items-center gap-2.5">
+            <StarMark size={28} />
             <span className="display" style={{ fontSize: '1.6rem' }}>Khwezi Flatela</span>
             <span className="text-xs uppercase hidden sm:inline" style={{ ...wide, color: 'var(--ink-faint)' }}>· ZA</span>
           </a>
@@ -178,16 +180,16 @@ export default function App() {
             </div>
             <div className="col-span-12 md:col-span-10 rise rise-2">
               <h1 className="display hero-display">
-                Software, SharePoint <br />
+                Power Platform <br />
                 and AI <em className="ital">that pays</em>
                 <br />
                 for itself.
               </h1>
             </div>
             <div className="col-span-12 md:col-start-3 md:col-span-7 rise rise-3 mt-2">
-              <p className="sm:hidden text-base leading-relaxed" style={{ color: 'var(--ink-soft)' }}>SharePoint and EDRMS architect in Benoni. 15+ years with Motus, SANBI and Goscor Group.</p>
+              <p className="sm:hidden text-base leading-relaxed" style={{ color: 'var(--ink-soft)' }}>Power Platform and Microsoft 365 consultant in Benoni. 20 years building, from Vienna and Montpellier to Motus and Goscor Group.</p>
               <p className="hidden sm:block text-lg md:text-xl leading-relaxed" style={{ color: 'var(--ink-soft)' }}>
-                I'm <strong style={{ color: 'var(--ink)' }}>Khwezi Flatela</strong> — a SharePoint and EDRMS architect based in Benoni. Grew up in Daveyton, East Rand. Fifteen years across employed roles and contracts for state agencies, mid-market firms and founder-led teams. New work is contracted through Flatela (Pty) Ltd.
+                I'm <strong style={{ color: 'var(--ink)' }}>Khwezi Flatela</strong>, a Power Platform and Microsoft 365 consultant based in Benoni. I automate the admin that eats a team's week, with the data kept safely in their own tenant. Twenty years of building, from a website deployed in Vienna to a Microsoft 365 rollout for 5,000+ users. New work is contracted through Flatela (Pty) Ltd.
               </p>
             </div>
             <div id="audit" className="col-span-12 md:col-start-3 md:col-span-9 rise rise-4 mt-4 card p-6 md:p-8 rounded-2xl" style={{ scrollMarginTop: '5rem' }}>
@@ -216,7 +218,7 @@ export default function App() {
             </div>
           </div>
           <div className="mt-16 md:mt-20 pt-6 border-t text-xs uppercase flex flex-wrap gap-x-6 gap-y-2" style={{ ...wide, color: 'var(--ink-faint)', borderColor: 'var(--rule)' }}>
-            <span>15+ years</span>
+            <span>20 years</span>
             <span>Motus · SANBI · Goscor Group · USAASA</span>
             <span>B-BBEE Level 1 EME</span>
             <span>CSD registered · MAAA1734821</span>
@@ -224,6 +226,8 @@ export default function App() {
           </div>
         </div>
       </section>
+
+      <BeadBand id="bead-hero" height={14} style={{ position: 'relative', zIndex: 2 }} />
 
       <Outcomes />
 
@@ -250,7 +254,7 @@ export default function App() {
             </div>
           </div>
           <div className="col-span-12 md:col-span-9">
-            <h2 className="display section-display mb-12">Fifteen years deep <em className="ital">into the work</em>.</h2>
+            <h2 className="display section-display mb-12">Twenty years deep <em className="ital">into the work</em>.</h2>
             <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10 items-start mb-16">
               <div className="md:col-span-5 mb-8 md:mb-0 min-w-0">
                 <div className="relative">
@@ -263,13 +267,36 @@ export default function App() {
               <div className="md:col-span-7 min-w-0">
                 <div className="space-y-6 text-lg" style={{ color: 'var(--ink-soft)' }}>
                   <p>
-                    I grew up in Daveyton on the East Rand and work from Benoni. The last fifteen years have been SharePoint, records, Power Platform and custom systems — Motus, SANBI, Goscor, USAASA and independent contracts. The years sit with me, not with one company name.
+                    I grew up in Daveyton on the East Rand and work from Benoni. My name, Khwezi, is the morning star in isiXhosa, which is where the mark on this site comes from.
                   </p>
                   <p>
-                    The Goscor Group contract ran April to December 2025 across about 961 people: HR pipelines on JotForm and SharePoint rollouts across divisions. New work is invoiced through <strong style={{ color: 'var(--ink)' }}>Flatela (Pty) Ltd</strong> (2026/291183/07) — B-BBEE Level 1 EME, CSD MAAA1734821.
+                    Since 2006 I've built for a standards body in Vienna, a biodiversity institute in Cape Town, a research lab in Montpellier, and South African corporates like Motus and Goscor Group. The tools changed from PHP and Joomla to Microsoft 365, Power Platform and AI. The job stayed the same: get messy information into shape.
+                  </p>
+                  <p>
+                    New work is invoiced through <strong style={{ color: 'var(--ink)' }}>Flatela (Pty) Ltd</strong> (2026/291183/07), B-BBEE Level 1 EME, CSD MAAA1734821.
                   </p>
                 </div>
               </div>
+            </div>
+            <div className="mt-4">
+              <div className="text-xs uppercase mb-10 flex items-center gap-3" style={{ ...wide, color: 'var(--ink-faint)' }}>
+                <StarMark size={18} title="" /> Ibali lam · My story
+              </div>
+              <ol className="relative story-line">
+                {story.map((c, i) => (
+                  <li key={c.period} className="relative grid grid-cols-12 gap-x-6 pb-12 last:pb-0">
+                    <div className="col-span-12 md:col-span-3 flex md:block items-center gap-3 mb-3 md:mb-0">
+                      <span className="story-dot"><BeadDot color={i % 2 ? BEAD.turquoise : BEAD.ochre} size={14} /></span>
+                      <div className="mono-num text-sm" style={{ color: 'var(--ink)' }}>{c.period}</div>
+                      <div className="text-xs uppercase md:mt-1" style={{ ...wide, color: 'var(--ink-faint)' }}>{c.place}</div>
+                    </div>
+                    <div className="col-span-12 md:col-span-9">
+                      <h3 className="display mb-3" style={{ fontSize: 'clamp(1.5rem, 2.2vw, 2rem)' }}>{c.title}</h3>
+                      <p className="text-base leading-relaxed max-w-2xl" style={{ color: 'var(--ink-soft)' }}>{c.text}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-10 mt-16 pt-12" style={{ borderTop: '1px solid var(--rule)' }}>
               {stats.map((s, i) => (
@@ -595,12 +622,16 @@ export default function App() {
         </div>
       </section>
 
+      <BeadBand id="bead-footer" height={14} style={{ position: 'relative', zIndex: 2 }} />
       <footer className="pt-14 pb-24 px-6 md:px-10" style={{ background: 'var(--ink)', color: 'var(--bone)', position: 'relative', zIndex: 2 }}>
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-10">
           <div>
-            <div className="display mb-3" style={{ fontSize: 'clamp(2.6rem, 5vw, 4rem)' }}>Khwezi Flatela</div>
+            <div className="flex items-center gap-4 mb-3">
+              <span className="rounded-2xl p-2" style={{ background: 'var(--bone)' }}><StarMark size={48} /></span>
+              <div className="display" style={{ fontSize: 'clamp(2.6rem, 5vw, 4rem)' }}>Khwezi Flatela</div>
+            </div>
             <div className="text-sm max-w-md" style={{ opacity: 0.65 }}>
-              Personal practice. SharePoint, EDRMS and Power Platform for Gauteng teams. Work contracted through FLATELA (PTY) LTD 2026/291183/07 · B-BBEE Level 1 EME · CSD MAAA1734821.
+              Personal practice. Power Platform, Microsoft 365 and AI automation for Gauteng teams. Work contracted through FLATELA (PTY) LTD 2026/291183/07 · B-BBEE Level 1 EME · CSD MAAA1734821.
             </div>
           </div>
           <div className="flex flex-col items-start md:items-end gap-5">
