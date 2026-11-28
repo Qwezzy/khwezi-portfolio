@@ -233,3 +233,28 @@ html {
 
 .client-logo { filter: grayscale(1) brightness(0); opacity: 0.6; transition: opacity .3s; }
 .client-logo:hover { opacity: 0.9; }
+
+/* Mailing-list pop-up */
+.sub-overlay { position: fixed; inset: 0; z-index: 80; background: rgba(17,17,16,0.55); display: flex; align-items: center; justify-content: center; padding: 20px; animation: subFade .25s ease; }
+.sub-card { position: relative; width: 100%; max-width: 460px; background: var(--bone); color: var(--ink); border-radius: 18px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,0.35); animation: subUp .3s ease; }
+.sub-body { padding: 28px 30px 26px; }
+.sub-close { position: absolute; top: 18px; right: 16px; width: 34px; height: 34px; border-radius: 999px; font-size: 22px; line-height: 1; color: var(--ink); background: rgba(17,17,16,0.06); }
+.sub-close:hover { background: rgba(17,17,16,0.12); }
+.sub-kicker { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--sienna); margin: 14px 0 6px; }
+.sub-title { font-size: clamp(1.7rem, 4.5vw, 2.15rem); line-height: 1.08; margin-bottom: 12px; }
+.sub-text { font-size: 15px; line-height: 1.55; color: var(--ink-soft); margin-bottom: 18px; }
+.sub-input { width: 100%; border: 1px solid var(--rule); background: #fff; border-radius: 10px; padding: 12px 14px; font-size: 15px; margin-bottom: 10px; color: var(--ink); }
+.sub-input:focus { outline: 2px solid var(--sienna); outline-offset: 1px; border-color: transparent; }
+.sub-btn { width: 100%; background: var(--ink); color: var(--bone); border-radius: 999px; padding: 13px 18px; font-size: 15px; font-weight: 600; }
+.sub-btn:hover { background: var(--sienna); }
+.sub-btn:disabled { opacity: .7; cursor: wait; }
+.sub-error { min-height: 1.2em; font-size: 13px; color: #A4321A; margin-top: 8px; }
+.sub-fine { font-size: 11.5px; line-height: 1.5; color: var(--ink-faint); margin-top: 6px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 640px) {
+  .sub-overlay { align-items: flex-end; padding: 0; }
+  .sub-card { max-width: none; border-radius: 18px 18px 0 0; }
+}
+@keyframes subFade { from { opacity: 0 } to { opacity: 1 } }
+@keyframes subUp { from { transform: translateY(16px); opacity: 0 } to { transform: none; opacity: 1 } }
+@media (prefers-reduced-motion: reduce) { .sub-overlay, .sub-card { animation: none; } }

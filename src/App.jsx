@@ -21,6 +21,8 @@ import { StarMark, BeadBand, BeadDot, BEAD } from './heritage';
 
 import { AUDIT_CAP, AUDIT_PRICE, BOOKING_URL as CAL, WA, WA_AUDIT, MAIL_AUDIT } from './config';
 import { outcomes } from './outcomes';
+import Subscribe, { openSubscribe } from './Subscribe';
+import { MAILCHIMP_URL } from './config';
 
 // Official logos, see LOGO-SOURCES.md. Shown in uniform monochrome.
 const clientLogos = [
@@ -635,6 +637,11 @@ export default function App() {
             </div>
           </div>
           <div className="flex flex-col items-start md:items-end gap-5">
+            {MAILCHIMP_URL && (
+              <button type="button" onClick={openSubscribe} className="rounded-full px-5 py-2.5 text-sm font-medium" style={{ background: 'var(--bone)', color: 'var(--ink)' }}>
+                Get the field notes
+              </button>
+            )}
             <div className="flex flex-wrap gap-3 text-xs mb-2">
               <a href={LI} target="_blank" rel="noopener noreferrer" className="underline-grow" style={{ opacity: 0.8 }}>LinkedIn</a>
               <a href={GBP} target="_blank" rel="noopener noreferrer" className="underline-grow" style={{ opacity: 0.8 }}>Google Business</a>
@@ -669,6 +676,8 @@ export default function App() {
         {AUDIT_PRICE} audit · WhatsApp
         <ArrowUpRight size={14} />
       </a>
+
+      <Subscribe />
     </div>
   );
 }
