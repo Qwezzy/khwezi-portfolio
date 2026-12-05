@@ -121,7 +121,7 @@ export default function Subscribe() {
         <button type="button" className="sub-close" onClick={close} aria-label="Close">×</button>
         <div className="sub-body">
           <StarMark size={36} title="" />
-          <div className="sub-kicker">Field notes · khwezi.online</div>
+          <div className="sub-kicker">Field notes</div>
           <h2 id="sub-title" className="display sub-title">Practical Power Platform and AI, <em className="ital">in your inbox</em>.</h2>
           {status === 'success' ? (
             <p className="sub-text" role="status">{message}</p>
