@@ -376,7 +376,7 @@ export default function App() {
                     <div>
                       <h4 className="text-xs uppercase mb-3 tracking-widest text-[var(--sienna)]" style={{ fontWeight: 600 }}>The Build</h4>
                       <p className="text-sm leading-relaxed" style={{ color: 'var(--ink-soft)' }}>{p.solution}</p>
-                      <a href={`mailto:khwezi@khwezi.online?subject=Requesting%20Case%20Study:%20${p.title}`} className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[var(--ink)] hover:text-[var(--sienna)] transition-colors">
+                      <a href={`mailto:qwezzy@gmail.com?subject=Requesting%20Case%20Study:%20${p.title}`} className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[var(--ink)] hover:text-[var(--sienna)] transition-colors">
                         <FileText size={14} /> Request Full Case Study (PDF)
                       </a>
                     </div>
@@ -589,7 +589,7 @@ export default function App() {
                 Senior contract, Microsoft Specialist, or full-time engagements. CV available on request — happy to do a discovery call to understand fit.
               </p>
               <div className="flex flex-wrap gap-3">
-                <a href="mailto:khwezi@khwezi.online?subject=Role%20enquiry" className="btn-ghost px-6 py-3 rounded-full text-sm inline-flex items-center gap-2">
+                <a href="mailto:qwezzy@gmail.com?subject=Role%20enquiry" className="btn-ghost px-6 py-3 rounded-full text-sm inline-flex items-center gap-2">
                   <Mail size={14} /> Send an email
                 </a>
                 <a href="/cv.html" target="_blank" className="btn-ghost px-6 py-3 rounded-full text-sm inline-flex items-center gap-2">
@@ -603,7 +603,7 @@ export default function App() {
               <Mail size={18} className="mt-0.5" style={{ opacity: 0.55 }} />
               <div>
                 <div className="text-xs uppercase mb-1" style={{ ...wide, color: 'var(--ink-faint)' }}>Email</div>
-                <a href="mailto:khwezi@khwezi.online" className="underline-grow">khwezi@khwezi.online</a>
+                <a href="mailto:qwezzy@gmail.com" className="underline-grow">qwezzy@gmail.com</a>
               </div>
             </div>
             <div className="flex items-start gap-3">
